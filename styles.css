@@ -1,1 +1,59 @@
 /*  your css code here. If applicable */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  text-align: center;
+  background: white;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+#verification_heading {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+#verification_subtext {
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+.code-container {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.code {
+  width: 40px;
+  height: 50px;
+  font-size: 24px;
+  text-align: center;
+  border: 2px solid #ccc;
+  border-radius: 5px;
+}
+.code:focus {
+  border-color: #7e4ae8;
+  outline: none;
+}
+
+.note {
+  font-size: 14px;
+  color: #666;
+  background: #eee;
+  padding: 10px;
+  border-radius: 5px;
+}
+
